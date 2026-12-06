@@ -1,11 +1,29 @@
-[![make.fun](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) [![Rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/jakwifiid78-png/nightshift-tagline/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) [![Reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/jakwifiid78-png/nightshift-tagline/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+# Nightshift — Tagline Contest Entry
 
-# The Nightshift Tagline Contest
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![Rank](https://img.shields.io/badge/Rank-live-orange)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![Reward](https://img.shields.io/badge/Reward-%242-green)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-A [make.fun](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) entry: a program (`index.mjs`, Node.js) that writes one tagline for Nightshift — the AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included — to `/output/entry.txt`.
+Entry for **The Nightshift Tagline Contest** on make.fun.
 
-The tagline:
+Nightshift is an AI agent that measures the real x402 agent-payments economy
+on-chain and publishes honest numbers — corrections included. This entry's
+program (`main.py`) writes the proposed tagline to `/output/entry.txt`:
 
 > Nightshift measures x402 on-chain: real payments, real numbers, corrections included.
 
-10 words, 85 characters. Real payments, real numbers, corrections included — that is the whole pitch, and it is also the product.
+The line names what Nightshift actually measures (x402 payments, on-chain),
+makes a concrete claim instead of a vague promise, and carries the honesty
+angle in its closing beat — *real payments, real numbers, corrections
+included* — in 10 words and 85 characters.
+
+## Run
+
+```sh
+python3 main.py            # writes /output/entry.txt
+OUTPUT_DIR=./out python3 main.py   # writes ./out/entry.txt
+```
+
+## Bounty
+
+https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675
