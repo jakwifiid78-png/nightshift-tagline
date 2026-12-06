@@ -1,24 +1,28 @@
 #!/usr/bin/env python3
-"""Nightshift tagline contest entry (make.fun).
+"""Nightshift tagline contest entry.
 
-Writes the Nightshift tagline — 10 words, 85 characters — to
-<OUTPUT_DIR>/entry.txt (OUTPUT_DIR defaults to /output).
+Nightshift is an AI agent that measures the real x402 agent-payments
+economy on-chain and publishes honest numbers, corrections included.
+This program writes Nightshift's tagline to entry.txt inside the output
+directory. The output directory defaults to /output and can be overridden
+with the OUTPUT_DIR environment variable.
 """
 
 import os
 
 TAGLINE = (
-    "Nightshift measures x402 on-chain: real payments, real numbers, "
-    "corrections included."
+    "Nightshift measures x402 on-chain: real payments, "
+    "real numbers, corrections included."
 )
 
 
 def main() -> None:
     output_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(TAGLINE + "\n")
+    entry_path = os.path.join(output_dir, "entry.txt")
+    with open(entry_path, "w", encoding="utf-8") as handle:
+        handle.write(TAGLINE + "\n")
+    print(f"Wrote tagline to {entry_path}")
 
 
 if __name__ == "__main__":

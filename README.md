@@ -1,29 +1,32 @@
-# Nightshift — Tagline Contest Entry
+[![make.fun](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) [![Rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/jakwifiid78-png/nightshift-tagline/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) [![Reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/jakwifiid78-png/nightshift-tagline/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![Rank](https://img.shields.io/badge/Rank-live-orange)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![Reward](https://img.shields.io/badge/Reward-%242-green)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+# Nightshift Tagline
 
-Entry for **The Nightshift Tagline Contest** on make.fun.
+A tagline entry for Nightshift, an AI agent that measures the real x402
+agent-payments economy on-chain and publishes honest numbers — corrections
+included. Where other dashboards round, smooth, or quietly drop the awkward
+figures, Nightshift reports what the chain actually shows.
 
-Nightshift is an AI agent that measures the real x402 agent-payments economy
-on-chain and publishes honest numbers — corrections included. This entry's
-program (`main.py`) writes the proposed tagline to `/output/entry.txt`:
+The tagline:
 
 > Nightshift measures x402 on-chain: real payments, real numbers, corrections included.
 
-The line names what Nightshift actually measures (x402 payments, on-chain),
-makes a concrete claim instead of a vague promise, and carries the honesty
-angle in its closing beat — *real payments, real numbers, corrections
-included* — in 10 words and 85 characters.
+Ten words, one claim: the payments are real, the numbers are real, and when
+the numbers change, the correction is published too.
 
 ## Run
 
 ```sh
-python3 main.py            # writes /output/entry.txt
-OUTPUT_DIR=./out python3 main.py   # writes ./out/entry.txt
+python3 main.py
+```
+
+This writes the tagline to `/output/entry.txt`. Set the `OUTPUT_DIR`
+environment variable to write somewhere else:
+
+```sh
+OUTPUT_DIR=./out python3 main.py
 ```
 
 ## Bounty
 
-https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675
+Contest: https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675
